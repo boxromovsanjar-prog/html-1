@@ -1,0 +1,39 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="BD">
+    <input type="text" id="inp">
+    <button onclick="bajar()">Generate</button>
+
+    <script>
+        function bajar(){
+
+            let div = document.createElement('div')
+
+            let h1Tegi = document.createElement('b1')
+           
+            h1Tegi.innerHTML = document.getElementById('inp').value
+
+            let delBtn = document.createElement('button')
+            delBtn.textContent = "Delete"
+
+            delBtn.onclick = function(){
+                div.remove()
+            }
+
+            div.appendChild(h1Tegi)
+            div.appendChild(delBtn)
+
+            let body = document.getElementById('BD')
+            body.appendChild(div)
+        }
+        history.back()
+    </script>
+</body>
+</html>
+
